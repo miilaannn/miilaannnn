@@ -1,7 +1,7 @@
 {
   "name": "MilaaanPlugin",
   "author": "Milaaan",
-  "version": "2.82.2",
+  "version": "2.83.0",
   "minVersion": "1.131.6 beta 3",
   "supportedVersion": "1.132.0 alpha 2",
   "update": "https://raw.githubusercontent.com/miilaannn/miilaannnn/main/plugin.json",
@@ -10,6 +10,7 @@
   "features": [
     "dev.milaaan.assembly.AssemblyFeature",
     "dev.milaaan.trinity.TrinityUpgrade",
+    "dev.milaaan.sentinel.Sentinel",
     "dev.milaaan.diminished.DiminishedRewards",
     "dev.milaaan.eco.EcoMode",
     "dev.milaaan.game_clicks.GameClicks",
