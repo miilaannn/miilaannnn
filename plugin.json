@@ -1,7 +1,7 @@
 {
   "name": "MilaaanPlugin",
   "author": "Milaaan",
-  "version": "2.96.15",
+  "version": "2.97.0",
   "minVersion": "1.131.6 beta 3",
   "supportedVersion": "1.132.0 alpha 2",
   "update": "https://raw.githubusercontent.com/miilaannn/miilaannnn/main/plugin.json",
@@ -10,6 +10,7 @@
   "features": [
     "dev.milaaan.assembly.AssemblyFeature",
     "dev.milaaan.trinity.TrinityUpgrade",
+    "dev.milaaan.skylab.SkylabUpgrade",
     "dev.milaaan.sentinel.Sentinel",
     "dev.milaaan.group.GroupAssist",
     "dev.milaaan.palladium.PalladiumModule",
